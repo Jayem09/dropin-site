@@ -26,7 +26,7 @@
     <p>DROPIN is published by Jayem09. The app is designed to keep your vault on your device. It does not require an account or operate a DROPIN server.</p>
 
     <h2>Information in your vault</h2>
-    <p>Information you choose to add—such as notes, credentials, Wi-Fi details, payment-card details, photos, videos, and files—is stored in the app on your device. DROPIN does not receive this vault content.</p>
+    <p>Information you choose to add—such as notes, credentials, Wi-Fi details, payment-card details, photos, videos, and files—is stored in the app on your device. The app does not transmit this vault content to its publisher.</p>
     <p>Vault database content is encrypted with SQLCipher. Protected content and imported files use AES-256-GCM encryption. The random vault key is stored in the device-only Keychain. Face ID or device authentication controls access to the app; biometric data is handled by iOS and is not provided to DROPIN.</p>
 
     <h2>Photos, videos, and files</h2>
@@ -36,10 +36,11 @@
     <p>When you create a backup, DROPIN encrypts it on your device using a recovery passphrase and AES-GCM. You choose whether and where to save or share that backup through the iOS share interface. Other apps or services you choose may process the exported file under their own privacy policies. Keep your recovery passphrase private.</p>
 
     <h2>Data collection and third parties</h2>
-    <p>DROPIN does not use an account, advertising, analytics, or telemetry service, and does not send vault data to its publisher. The app uses Apple system features for authentication, photo and file selection, and sharing. Those features are governed by Apple’s terms and privacy practices.</p>
+    <p>DROPIN does not require an account and does not collect personal information through the app. It does not use advertising, analytics, or telemetry services. The app uses Apple system features for authentication, photo and file selection, and sharing. Those features are governed by Apple’s terms and privacy practices.</p>
+    <p>If you contact support by opening a GitHub issue, the information you submit—including your GitHub account details and issue text—is handled by GitHub and may be publicly visible. GitHub’s privacy practices apply to that information. Do not include vault contents or other sensitive information in an issue.</p>
 
     <h2>Retention and deletion</h2>
-    <p>Vault contents are stored locally. You can delete items using the app’s delete controls. DROPIN has no account or server from which the publisher could retrieve or delete your vault. Manage exported backups in the places where you saved or shared them. iOS device backup and restore behavior is controlled by Apple and your device settings.</p>
+    <p>Vault contents are stored locally. You can delete items using the app’s delete controls. DROPIN has no account or server from which the publisher could retrieve or delete your vault. The vault database may be included in an iOS device backup according to your device settings; imported files are excluded from iOS backups by the app. Apple controls its device backup and restore services. Manage exported backups in the places where you saved or shared them.</p>
 
     <h2>Children</h2>
     <p>DROPIN is not directed to children and does not knowingly collect personal information from children.</p>
